@@ -24,4 +24,4 @@ In Google Scholar, go to
 - Library Links
 Search for your institution and select all libraries that apply to you.
 <img width="867" height="188" alt="image" src="https://github.com/user-attachments/assets/62bfc59d-f200-4cba-991d-3fd8f5f10b12" />
-Then, links to that article within those libraries appears on the right of the article `Find@UMD` for me.
+Then, links to that article within those libraries appears on the right of the article ``Find@UMD`` for me.
