@@ -1,4 +1,4 @@
-### Check citations with Crossref and DOI
+### Check citations with Crossref and DOI via curl
 ```
 curl -LH "Accept: application/x-bibtex" https://doi.org/10.1016/j.conengprac.2019.05.022
 
